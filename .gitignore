@@ -1,0 +1,16 @@
+# Environnement virtuel
+venv/
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+
+# Fichiers IDE (VS Code)
+.vscode/
+.idea/
+
+# Modèles lourds (optionnel, mais souvent on les garde pour la démo)
+# *.zip
+
+# Logs
+*.log
